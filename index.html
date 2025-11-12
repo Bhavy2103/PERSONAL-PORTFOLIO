@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profile Hero — Responsive</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Bhavy Shah</a>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home" data-target="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-target="#about">About</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience" data-target="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills" data-target="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio" data-target="#portfolio">portfolio</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-target="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- LOADER -->
+    <div id="loader" class="loader-overlay" aria-hidden="true">
+        <div class="loader-box" role="status" aria-live="polite">
+            <div class="loader-spinner" aria-hidden="true"></div>
+            <div class="loader-progress">
+                <div id="loaderBar" class="loader-bar"></div>
+            </div>
+            <div class="small">Loading, please wait…</div>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <header id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center gx-4">
+                <div class="col-lg-4 col-md-5 d-flex justify-content-center mb-4 mb-md-0">
+                    <div class="photo-frame">
+                        <img src="p1.jpg" alt="Profile photo" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col-lg-7 offset-lg-1 col-md-7">
+                    <div class="p-3 p-md-4">
+                        <h1 class="hero-title">Bhavy Shah</h1>
+                        <p class="subtitle">Web Developer</p>
+
+                        <p class="muted-small mb-2">BCA</p>
+
+                        <p class="mb-2"><strong>CURRENT:</strong> WEB DEVELOPER .
+                            <button class="btn btn-dark btn-sm btn-pill ms-2">VIEW MORE</button>
+                        </p>
+
+                        <p class="mb-0"><strong>EDUCATION:</strong> BACHELOR OF COMPUTER APPLICATION
+                            <button class="btn btn-dark btn-sm btn-pill ms-2">VIEW MORE</button>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row align-items-start gy-4">
+                <!-- Left column -->
+                <div class="col-lg-8">
+                    <h2 class="fw-bold mb-4">ABOUT ME</h2>
+
+                    <!-- Always visible paragraph -->
+                    <p>
+                        I am a highly skilled web developer with expertise in Angular, HTML5, HTML,
+                        JavaScript, Node.js, CSS, GitHub, and Hostinger. With a passion for creating
+                        immersive web experiences, I have honed my skills to deliver exceptional
+                        results in the field of web development.
+                    </p>
+
+                    <!-- Hidden paragraphs -->
+                    <div id="moreAbout">
+                        <p>
+                            Throughout my career, I have gained hands-on experience in developing dynamic and responsive
+                            websites using the Angular framework. My expertise in Angular allows me to build efficient,
+                            scalable, and user-friendly web applications that meet clients' specific requirements.
+                        </p>
+
+                        <p>
+                            I take pride in my ability to transform complex concepts into intuitive and visually
+                            appealing
+                            web solutions. Leveraging my proficiency in HTML5, JavaScript, CSS, and Node.js, I have
+                            successfully executed numerous projects, including mobile apps, websites, and portfolios.
+                        </p>
+
+                        <p>
+                            Driven by a desire to push boundaries and exceed expectations, I am committed to delivering
+                            high-quality work on every project. I thrive in collaborative environments and enjoy working
+                            closely with clients to understand their vision and translate it into an engaging web
+                            presence.
+                        </p>
+
+                        <p>
+                            I invite you to explore a curated collection of my best work in web development. From sleek
+                            and
+                            modern designs to seamless functionality, each project showcases my attention to detail and
+                            commitment to creating exceptional user experiences. I am open to discussing potential
+                            collaborations or projects, and I am eager to bring your ideas to life.
+                        </p>
+
+                        <p>
+                            Feel free to reach out to me to discuss how we can work together to achieve your web
+                            development
+                            goals. Let's create something remarkable together.
+                        </p>
+                    </div>
+
+                    <!-- Button -->
+                    <button id="toggleAboutBtn" class="btn btn-dark btn-pill mt-3 px-4">VIEW MORE</button>
+                </div>
+
+                <!-- Right column -->
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-3 shadow-sm bg-white text-dark">
+                        <h4 class="fw-bold mb-4">Personal Details</h4>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-2"><strong>BIRTHDAY:</strong> 23-02-2006</li>
+                            <li class="mb-2"><strong>MARITAL:</strong> Unmarried</li>
+                            <li class="mb-2"><strong>NATIONALITY:</strong> Indian</li>
+                            <li class="mb-2"><strong>SKYPE:</strong> Bhavy Shah</li>
+                            <li class="mb-2"><strong>PHONE:</strong> +91 81419-93279</li>
+                            <li class="mb-0"><strong>EMAIL:</strong>
+                                <a href="mailto:shahbhavy260@gmail.com">shahbhavy260@gmail.com</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-5">
+        <div class="container">
+
+            <!-- EXPERIENCE SECTION -->
+            <h2 class="fw-bold mb-4 text-dark">EXPERIENCE</h2>
+            <div class="row gx-0 shadow-sm rounded bg-white overflow-hidden mb-5">
+                <!-- left timeline column -->
+                <div class="col-md-3 d-flex flex-column justify-content-center experience-left p-4 text-white">
+                    <div class="mb-3 small">FROM</div>
+                    <div class="fw-bold h5">Oct 2018</div>
+                    <div class="small text-muted mb-3">(7 MONTHS)</div>
+
+                    <div class="mb-3 small">TO</div>
+                    <div class="fw-bold h5">Apr 2019</div>
+
+                    <div class="mt-4">
+                        <div class="fw-bold fs-5">ScrumBees<br />Technologies</div>
+                        <div class="small text-uppercase mt-1">Vadodara, Gujarat</div>
+                    </div>
+                </div>
+
+                <!-- right detail column -->
+                <div class="col-md-9 p-4">
+                    <h3 class="fw-bold">Web Developer (Internship)</h3>
+                    <p class="text-muted mb-3">
+                        As a Web Developer Intern at Scrumbees, I gained valuable hands-on experience in designing and
+                        developing dynamic and user-friendly websites. Working alongside a team of skilled
+                        professionals, I actively contributed to various projects and played a pivotal role in ensuring
+                        the successful execution of web development tasks.
+                    </p>
+
+                    <ul class="mb-0 ps-3 text-muted">
+                        <li>Collaborated with the development team to design and implement visually appealing and
+                            responsive web pages using HTML, CSS, and JavaScript.</li>
+                        <li>Assisted in developing and maintaining the company’s website, ensuring it remained
+                            up-to-date and aligned with web development best practices.</li>
+                        <li>Conducted thorough testing and debugging of web applications to identify and resolve any
+                            technical issues.</li>
+                        <li>Worked closely with project managers and designers to translate requirements into
+                            functional, user-friendly web interfaces.</li>
+                        <li>Performed website maintenance tasks including content updates, bug fixes, and performance
+                            optimizations.</li>
+                        <li>Stayed current with emerging web technologies and trends to continuously improve quality and
+                            performance.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- EDUCATION SECTION -->
+            <h2 class="fw-bold mb-4 text-dark">EDUCATION</h2>
+            <div class="row gy-4">
+                <div class="col-md-6">
+                    <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-mortarboard-fill fs-2 text-primary me-3"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">D.N.INSTITUTE OF COMPUTER APPLICATION</h5>
+                                <p class="mb-0 text-secondary">SARDAR PATEL University</p>
+                                <p class="mb-1 text-muted">Bachelors of Computer APPLICATION</p>
+                                <strong class="text-primary">2025</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-mortarboard-fill fs-2 text-primary me-3"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">SHREE C.N VIDHYALAY</h5>
+                                <p class="mb-0 text-secondary">Gujarat SECONDARY AND HIGH SECONDARY</p>
+                                <p class="mb-1 text-muted">HIGH SECONDARY SCHOOL IN COMMERCE</p>
+                                <strong class="text-primary">2022</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-dark">SKILLS & LANGUAGE</h2>
+            <div class="row gy-4">
+
+                <!-- Skills Column -->
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <ul class="list-unstyled skill-list mb-0">
+                                <li><strong>HTML</strong>
+                                    <div class="bar"></div>
+                                </li>
+                                <li><strong>CSS</strong>
+                                    <div class="bar"></div>
+                                </li>
+                                <li><strong>JAVASCRIPT</strong>
+                                    <div class="bar"></div>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <div class="col-md-6">
+                            <ul class="list-unstyled skill-list mb-0">
+                                <li><strong>GITHUB</strong>
+                                    <div class="bar"></div>
+                                </li>
+                                <li><strong>GIT</strong>
+                                    <div class="bar"></div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages Column -->
+                <div class="col-lg-4">
+                    <div class="p-4 bg-white rounded-3 shadow-sm text-dark">
+                        <h4 class="fw-bold mb-4">Languages</h4>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-2"><strong>ENGLISH:</strong> <span class="text-secondary">Middle</span></li>
+                            <li class="mb-2"><strong>HINDI:</strong> <span class="text-secondary">Advanced</span></li>
+                            <li class="mb-0"><strong>GUJARATI:</strong> <span class="text-secondary">Advanced | Mother
+                                    Tongue</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="portfolio" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-dark">PORTFOLIO</h2>
+
+            <!-- Filter Buttons -->
+            <div class="mb-5 text-center">
+                <button class="filter-btn active" data-filter="all">Show All</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="row g-4 portfolio-grid">
+                <!-- Example Items (replace img src with your own) -->
+                <div class="col-md-4 col-sm-6 portfolio-item" data-category="webapp">
+                    <div class="portfolio-box">
+                        <img src="p1.png" class="img-fluid rounded" alt="Project 1">
+                        <div class="portfolio-overlay">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 portfolio-item" data-category="website">
+                    <div class="portfolio-box">
+                        <img src="p2.png" class="img-fluid rounded" alt="Project 2">
+                        <div class="portfolio-overlay">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 portfolio-item" data-category="webapp">
+                    <div class="portfolio-box">
+                        <img src="p3.png" class="img-fluid rounded" alt="Project 3">
+                        <div class="portfolio-overlay">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact-section py-5 text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8">
+
+                    <div class="contact-info">
+                        <div class="info-item mb-4">
+                            <i class="bi bi-envelope fs-3 me-3"></i>
+                            <div>
+                                <p class="text-uppercase small mb-0">Email</p>
+                                <h5 class="mb-0">shahbhavy260@gmail.com</h5>
+                            </div>
+                        </div>
+
+                        <div class="info-item mb-4">
+                            <i class="bi bi-telephone fs-3 me-3"></i>
+                            <div>
+                                <p class="text-uppercase small mb-0">Phone</p>
+                                <h5 class="mb-0">+91 9327988029</h5>
+                            </div>
+                        </div>
+
+                        <div class="info-item mb-4">
+                            <i class="bi bi-skype fs-3 me-3"></i>
+                            <div>
+                                <p class="text-uppercase small mb-0">Skype</p>
+                                <h5 class="mb-0">Shah Bhavy</h5>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bottom-strip">
+        <div class="container text-center py-4">
+            <button id="downloadAllBtn" class="btn btn-primary btn-lg d-inline-flex align-items-center">
+                <i class="bi bi-download fs-5 me-2"></i> Download All Resumes
+            </button>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
